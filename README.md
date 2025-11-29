@@ -26,7 +26,7 @@ Tomlify is a lightweight web service that converts JSON data to TOML format. It 
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
+git clone https://github.com/pivattogui/tomlify
 cd tomlify
 ```
 
